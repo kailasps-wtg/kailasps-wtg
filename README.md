@@ -1,7 +1,8 @@
-Hi, I'm Kailas 👋
+# Hi, I'm Kailas 👋
 
-Associate Implementation Engineer — Product & Development (P&D) | Supply WiseTech Global
-I work on the Product & Development team within the Supply division at WiseTech Global, focusing on implementation engineering.
+**Associate Implementation Engineer** · Professional Servies · Supply @ WiseTech Global
 
-📫 Reach Out
-Feel free to connect with me via email — kailas.ps@wisetechglobal.com.
+I work on the WiseTech Global's Supply division, focusing on implementation engineering for **e2open Supply Chain Process Manager (SCPM)** on the e2open SSP platform.
+
+### 📫 Reach out
+📧 [kailas.ps@wisetechglobal.com](mailto:kailas.ps@wisetechglobal.com)

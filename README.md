@@ -10,7 +10,5 @@ I work on the WiseTech Global's Supply division, focusing on implementation engi
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=kailasps-wtg&show_icons=true&theme=transparent)
 
-![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=kailasps-wtg&theme=github-compact)
-
 ### 📫 Reach out
 📧 [kailas.ps@wisetechglobal.com](mailto:kailas.ps@wisetechglobal.com)
